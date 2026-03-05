@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TadolaExamBrowser/TadolaExamBrowser.csproj" />
+  <Project Path="TadolaExamLauncher/TadolaExamLauncher.csproj" />
+</Solution>
