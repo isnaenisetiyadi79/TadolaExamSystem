@@ -3,6 +3,18 @@
   "WorkspaceRootPath": "D:\\Project MExambro\\TadolaExamSystem\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{6C56FC63-3D8D-9AD2-785B-4288175E08B9}|TadolaExamLauncher\\TadolaExamLauncher.csproj|d:\\project mexambro\\tadolaexamsystem\\tadolaexamlauncher\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C56FC63-3D8D-9AD2-785B-4288175E08B9}|TadolaExamLauncher\\TadolaExamLauncher.csproj|solutionrelative:tadolaexamlauncher\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1B32213-336D-63B3-16F9-AF50BAB27D95}|TadolaExamBrowser\\TadolaExamBrowser.csproj|d:\\project mexambro\\tadolaexamsystem\\tadolaexambrowser\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E1B32213-336D-63B3-16F9-AF50BAB27D95}|TadolaExamBrowser\\TadolaExamBrowser.csproj|solutionrelative:tadolaexambrowser\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1B32213-336D-63B3-16F9-AF50BAB27D95}|TadolaExamBrowser\\TadolaExamBrowser.csproj|d:\\project mexambro\\tadolaexamsystem\\tadolaexambrowser\\keyboardhook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1B32213-336D-63B3-16F9-AF50BAB27D95}|TadolaExamBrowser\\TadolaExamBrowser.csproj|solutionrelative:tadolaexambrowser\\keyboardhook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{E1B32213-336D-63B3-16F9-AF50BAB27D95}|TadolaExamBrowser\\TadolaExamBrowser.csproj|d:\\project mexambro\\tadolaexamsystem\\tadolaexambrowser\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E1B32213-336D-63B3-16F9-AF50BAB27D95}|TadolaExamBrowser\\TadolaExamBrowser.csproj|solutionrelative:tadolaexambrowser\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -11,12 +23,12 @@
       "RelativeMoniker": "D:0:0:{8FB61A13-D151-4DBC-B983-5820AA4608F6}|TadolaExamBrowser\\TadolaExamBrowser.csproj|solutionrelative:tadolaexambrowser\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{CEE110E3-AE14-4E2C-973C-C209C77E91BA}|TadolaExamLauncher\\TadolaExamLauncher.csproj|D:\\Project MExambro\\TadolaExamSystem\\tadolaexamlauncher\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{CEE110E3-AE14-4E2C-973C-C209C77E91BA}|TadolaExamLauncher\\TadolaExamLauncher.csproj|solutionrelative:tadolaexamlauncher\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{E1B32213-336D-63B3-16F9-AF50BAB27D95}|TadolaExamBrowser\\TadolaExamBrowser.csproj|d:\\project mexambro\\tadolaexamsystem\\tadolaexambrowser\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1B32213-336D-63B3-16F9-AF50BAB27D95}|TadolaExamBrowser\\TadolaExamBrowser.csproj|solutionrelative:tadolaexambrowser\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E1B32213-336D-63B3-16F9-AF50BAB27D95}|TadolaExamBrowser\\TadolaExamBrowser.csproj|d:\\project mexambro\\tadolaexamsystem\\tadolaexambrowser\\keyboardhook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E1B32213-336D-63B3-16F9-AF50BAB27D95}|TadolaExamBrowser\\TadolaExamBrowser.csproj|solutionrelative:tadolaexambrowser\\keyboardhook.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{CEE110E3-AE14-4E2C-973C-C209C77E91BA}|TadolaExamLauncher\\TadolaExamLauncher.csproj|D:\\Project MExambro\\TadolaExamSystem\\tadolaexamlauncher\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CEE110E3-AE14-4E2C-973C-C209C77E91BA}|TadolaExamLauncher\\TadolaExamLauncher.csproj|solutionrelative:tadolaexamlauncher\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
       "AbsoluteMoniker": "D:0:0:{6C56FC63-3D8D-9AD2-785B-4288175E08B9}|TadolaExamLauncher\\TadolaExamLauncher.csproj|d:\\project mexambro\\tadolaexamsystem\\tadolaexamlauncher\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -30,23 +42,62 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\Project MExambro\\TadolaExamSystem\\TadolaExamBrowser\\Form1.cs",
+              "RelativeDocumentMoniker": "TadolaExamBrowser\\Form1.cs",
+              "ToolTip": "D:\\Project MExambro\\TadolaExamSystem\\TadolaExamBrowser\\Form1.cs [Design]",
+              "RelativeToolTip": "TadolaExamBrowser\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T09:38:04.713Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Project MExambro\\TadolaExamSystem\\TadolaExamBrowser\\Program.cs",
+              "RelativeDocumentMoniker": "TadolaExamBrowser\\Program.cs",
+              "ToolTip": "D:\\Project MExambro\\TadolaExamSystem\\TadolaExamBrowser\\Program.cs",
+              "RelativeToolTip": "TadolaExamBrowser\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T09:23:36.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Project MExambro\\TadolaExamSystem\\TadolaExamLauncher\\Program.cs",
+              "RelativeDocumentMoniker": "TadolaExamLauncher\\Program.cs",
+              "ToolTip": "D:\\Project MExambro\\TadolaExamSystem\\TadolaExamLauncher\\Program.cs",
+              "RelativeToolTip": "TadolaExamLauncher\\Program.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBgAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-05T09:00:42.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "KeyboardHook.cs",
               "DocumentMoniker": "D:\\Project MExambro\\TadolaExamSystem\\TadolaExamBrowser\\KeyboardHook.cs",
               "RelativeDocumentMoniker": "TadolaExamBrowser\\KeyboardHook.cs",
               "ToolTip": "D:\\Project MExambro\\TadolaExamSystem\\TadolaExamBrowser\\KeyboardHook.cs",
               "RelativeToolTip": "TadolaExamBrowser\\KeyboardHook.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAABCAAAAAAAAAA==",
+              "ViewState": "AgIAADsAAAAAAAAAAAAIwD4AAABCAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-05T08:37:22.468Z"
+              "WhenOpened": "2026-03-05T08:37:22.468Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 7,
               "Title": "Form1.cs",
               "DocumentMoniker": "D:\\Project MExambro\\TadolaExamSystem\\TadolaExamLauncher\\Form1.cs",
               "RelativeDocumentMoniker": "TadolaExamLauncher\\Form1.cs",
@@ -59,7 +110,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 6,
               "Title": "Form1.cs [Design]",
               "DocumentMoniker": "D:\\Project MExambro\\TadolaExamSystem\\TadolaExamLauncher\\Form1.cs",
               "RelativeDocumentMoniker": "TadolaExamLauncher\\Form1.cs",
@@ -70,20 +121,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "Form1.cs",
               "DocumentMoniker": "D:\\Project MExambro\\TadolaExamSystem\\TadolaExamBrowser\\Form1.cs",
               "RelativeDocumentMoniker": "TadolaExamBrowser\\Form1.cs",
               "ToolTip": "D:\\Project MExambro\\TadolaExamSystem\\TadolaExamBrowser\\Form1.cs",
               "RelativeToolTip": "TadolaExamBrowser\\Form1.cs",
-              "ViewState": "AgIAABMAAAAAAAAAAAA1wCoAAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAACkAAAAAAAAAAAAwwCoAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-05T08:21:53.093Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 4,
               "Title": "Form1.cs [Design]",
               "DocumentMoniker": "D:\\Project MExambro\\TadolaExamSystem\\TadolaExamBrowser\\Form1.cs",
               "RelativeDocumentMoniker": "TadolaExamBrowser\\Form1.cs",

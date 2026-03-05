@@ -25,3 +25,4 @@ D:\Project MExambro\TadolaExamSystem\TadolaExamBrowser\obj\Debug\net10.0-windows
 D:\Project MExambro\TadolaExamSystem\TadolaExamBrowser\obj\Debug\net10.0-windows\TadolaExamBrowser.pdb
 D:\Project MExambro\TadolaExamSystem\TadolaExamBrowser\obj\Debug\net10.0-windows\TadolaExamBrowser.genruntimeconfig.cache
 D:\Project MExambro\TadolaExamSystem\TadolaExamBrowser\obj\Debug\net10.0-windows\ref\TadolaExamBrowser.dll
+D:\Project MExambro\TadolaExamSystem\TadolaExamBrowser\obj\Debug\net10.0-windows\TadolaExamBrowser.sourcelink.json
