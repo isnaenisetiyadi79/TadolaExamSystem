@@ -1,3 +1,2 @@
-2026/03/07-17:01:54.337 36f0 Reusing MANIFEST D:\Project MExambro\TadolaExamSystem\TadolaExamLauncher\bin\Release\net10.0-windows\Browser\TadolaExamBrowser.exe.WebView2\EBWebView\Default\Local Storage\leveldb/MANIFEST-000001
-2026/03/07-17:01:54.349 36f0 Recovering log #3
-2026/03/07-17:01:54.352 36f0 Reusing old log D:\Project MExambro\TadolaExamSystem\TadolaExamLauncher\bin\Release\net10.0-windows\Browser\TadolaExamBrowser.exe.WebView2\EBWebView\Default\Local Storage\leveldb/000003.log 
+2026/03/07-16:55:55.387 49c4 Creating DB D:\Project MExambro\TadolaExamSystem\TadolaExamBrowser\bin\Release\net10.0-windows\TadolaExamBrowser.exe.WebView2\EBWebView\Default\Local Storage\leveldb since it was missing.
+2026/03/07-16:55:55.417 49c4 Reusing MANIFEST D:\Project MExambro\TadolaExamSystem\TadolaExamBrowser\bin\Release\net10.0-windows\TadolaExamBrowser.exe.WebView2\EBWebView\Default\Local Storage\leveldb/MANIFEST-000001

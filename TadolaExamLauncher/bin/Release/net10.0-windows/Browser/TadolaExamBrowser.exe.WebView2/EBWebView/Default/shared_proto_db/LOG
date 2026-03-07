@@ -1,3 +1,2 @@
-2026/03/07-17:01:54.309 3120 Reusing MANIFEST D:\Project MExambro\TadolaExamSystem\TadolaExamLauncher\bin\Release\net10.0-windows\Browser\TadolaExamBrowser.exe.WebView2\EBWebView\Default\shared_proto_db/MANIFEST-000001
-2026/03/07-17:01:54.310 3120 Recovering log #3
-2026/03/07-17:01:54.311 3120 Reusing old log D:\Project MExambro\TadolaExamSystem\TadolaExamLauncher\bin\Release\net10.0-windows\Browser\TadolaExamBrowser.exe.WebView2\EBWebView\Default\shared_proto_db/000003.log 
+2026/03/07-16:55:55.423 5024 Creating DB D:\Project MExambro\TadolaExamSystem\TadolaExamBrowser\bin\Release\net10.0-windows\TadolaExamBrowser.exe.WebView2\EBWebView\Default\shared_proto_db since it was missing.
+2026/03/07-16:55:55.432 5024 Reusing MANIFEST D:\Project MExambro\TadolaExamSystem\TadolaExamBrowser\bin\Release\net10.0-windows\TadolaExamBrowser.exe.WebView2\EBWebView\Default\shared_proto_db/MANIFEST-000001

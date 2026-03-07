@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TadolaExamBrowser")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1e04eb67e7d0b0e2ca0f27b8f07647990a812cbc")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+09172753fa2d33c893a7ea5cad5ceaebb5c1aa20")]
 [assembly: System.Reflection.AssemblyProductAttribute("TadolaExamBrowser")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TadolaExamBrowser")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

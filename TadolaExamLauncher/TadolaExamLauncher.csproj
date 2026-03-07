@@ -13,5 +13,16 @@
   <ItemGroup>
     <Content Include="exam.ico" />
   </ItemGroup>
+	<Target Name="CopyBrowser" AfterTargets="Build">
 
+		<ItemGroup>
+			<BrowserFiles Include="..\TadolaExamBrowser\bin\$(Configuration)\net10.0-windows\**\*.*" />
+		</ItemGroup>
+
+		<Copy
+			SourceFiles="@(BrowserFiles)"
+			DestinationFiles="@(BrowserFiles->'$(OutDir)Browser\%(RecursiveDir)%(Filename)%(Extension)')"
+			SkipUnchangedFiles="true" />
+
+	</Target>
 </Project>
