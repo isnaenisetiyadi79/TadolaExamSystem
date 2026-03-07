@@ -1,5 +1,6 @@
 using System.Diagnostics;
 using System.IO;
+using System.Threading.Tasks;
 
 namespace TadolaExamLauncher
 {
@@ -15,9 +16,12 @@ namespace TadolaExamLauncher
             this.ShowInTaskbar = false;
         }
 
-        private void Form1_Load(object sender, EventArgs e)
+        private async void Form1_Load(object sender, EventArgs e)
         {
             StartExam();
+            await Task.Delay(5000); // tunggu browser start
+            Program.EnableExamShell();   // aktifkan exam shell
+            this.watchdogTimer.Start();
         }
 
         void StartExam()
@@ -26,56 +30,84 @@ namespace TadolaExamLauncher
             {
                 string baseDir = AppDomain.CurrentDomain.BaseDirectory;
 
-                string browserPath = Path.GetFullPath(
-                    Path.Combine(baseDir,
-                    @"..\..\..\..\TadolaExamBrowser\bin\Debug\net10.0-windows\TadolaExamBrowser.exe"));
+                //INI UNTUK DEBUG VISUAL STUDIO
+                //string browserPath = Path.GetFullPath(
+                //    Path.Combine(baseDir,
+                //    @"..\..\..\..\TadolaExamBrowser\bin\Debug\net10.0-windows\TadolaExamBrowser.exe"));
 
+                //INI UNTUK RELEASE
+                string browserPath = Path.Combine(
+                AppDomain.CurrentDomain.BaseDirectory,
+                 "Browser",
+                 "TadolaExamBrowser.exe"
+                );
+                //MessageBox.Show(browserPath);
                 if (!File.Exists(browserPath))
                 {
                     MessageBox.Show("Browser tidak ditemukan di:\n" + browserPath);
                     return;
                 }
 
-                Process.Start(browserPath);
+                //Process.Start(browserPath);
+                //examProcess = Process.Start(browserPath);
+                examProcess = Process.Start(new ProcessStartInfo
+                {
+                    FileName = browserPath,
+                    UseShellExecute = true
+                });
             }
             catch (Exception ex)
             {
                 MessageBox.Show(ex.Message);
             }
 
-            Application.Exit();
+            //Application.Exit();
         }
 
         private void watchdogTimer_Tick(object sender, EventArgs e)
         {
-            KillForbiddenApps();
 
+            KillForbiddenApps();
+            Program.EnableExamShell();
             if (examProcess == null || examProcess.HasExited)
             {
                 StartExam();
             }
         }
-        void KillForbiddenApps()
+        static void KillForbiddenApps()
         {
-            string[] blocked =
+            foreach (Process p in Process.GetProcesses())
             {
-        "Taskmgr",
-        "cmd",
-        "powershell",
-        "regedit"
-    };
-
-            foreach (string name in blocked)
-            {
-                foreach (Process p in Process.GetProcessesByName(name))
+                try
                 {
-                    try
+                    string name = p.ProcessName;
+
+                    if (!allowedProcesses.Contains(name))
                     {
-                        p.Kill();
+                        // contoh blok aplikasi berbahaya
+                        if (name == "chrome" ||
+                            name == "msedge" ||
+                            name == "firefox" ||
+                            //name == "explorer" ||
+                            name == "cmd" ||
+                            name == "powershell" ||
+                            name == "regedit" ||
+                            name == "taskmgr")
+                        {
+                            p.Kill();
+                        }
                     }
-                    catch { }
                 }
+                catch { }
             }
         }
+        static readonly string[] allowedProcesses =
+        {
+             "TadolaExamLauncher",
+            "TadolaExamBrowser",
+             //"explorer",
+            "System",
+             "Idle"
+        };
     }
 }

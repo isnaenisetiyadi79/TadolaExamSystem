@@ -53,14 +53,32 @@ namespace TadolaExamBrowser
 
                 bool alt = (Control.ModifierKeys & Keys.Alt) == Keys.Alt;
                 bool ctrl = (Control.ModifierKeys & Keys.Control) == Keys.Control;
+                bool shift = (Control.ModifierKeys & Keys.Shift) == Keys.Shift;
 
                 Keys key = (Keys)vkCode;
+
+                // SHORTCUT ADMIN EXIT
+                if (ctrl && alt && shift && key == Keys.F12)
+                {
+                    if (Application.OpenForms.Count > 0)
+                    {
+                        Form f = Application.OpenForms[0];
+
+                        f.BeginInvoke(new Action(() =>
+                        {
+                            ((Form1)f).AttemptExit();
+                        }));
+                    }
+
+                    return (IntPtr)1;
+                }
+
 
                 // BLOK KOMBINASI BERBAHAYA
 
                 if (
                     (alt && key == Keys.Tab) ||        // ALT TAB
-                    //(alt && key == Keys.F4) ||         // ALT F4
+                    (alt && key == Keys.F4) ||         // ALT F4
                     (key == Keys.LWin) ||              // WIN
                     (key == Keys.RWin) ||              // WIN
                     (ctrl && key == Keys.Escape) ||    // CTRL ESC

@@ -35,7 +35,7 @@
             // watchdogTimer
             // 
             watchdogTimer.Enabled = true;
-            watchdogTimer.Interval = 2000;
+            watchdogTimer.Interval = 1000;
             watchdogTimer.Tick += watchdogTimer_Tick;
             // 
             // Form1

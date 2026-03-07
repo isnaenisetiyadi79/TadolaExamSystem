@@ -9,9 +9,9 @@ D:\Project MExambro\TadolaExamSystem\TadolaExamLauncher\obj\Debug\net10.0-window
 D:\Project MExambro\TadolaExamSystem\TadolaExamLauncher\obj\Debug\net10.0-windows\TadolaExamLauncher.AssemblyInfoInputs.cache
 D:\Project MExambro\TadolaExamSystem\TadolaExamLauncher\obj\Debug\net10.0-windows\TadolaExamLauncher.AssemblyInfo.cs
 D:\Project MExambro\TadolaExamSystem\TadolaExamLauncher\obj\Debug\net10.0-windows\TadolaExamLauncher.csproj.CoreCompileInputs.cache
+D:\Project MExambro\TadolaExamSystem\TadolaExamLauncher\obj\Debug\net10.0-windows\TadolaExamLauncher.sourcelink.json
 D:\Project MExambro\TadolaExamSystem\TadolaExamLauncher\obj\Debug\net10.0-windows\TadolaExamLauncher.dll
 D:\Project MExambro\TadolaExamSystem\TadolaExamLauncher\obj\Debug\net10.0-windows\refint\TadolaExamLauncher.dll
 D:\Project MExambro\TadolaExamSystem\TadolaExamLauncher\obj\Debug\net10.0-windows\TadolaExamLauncher.pdb
 D:\Project MExambro\TadolaExamSystem\TadolaExamLauncher\obj\Debug\net10.0-windows\TadolaExamLauncher.genruntimeconfig.cache
 D:\Project MExambro\TadolaExamSystem\TadolaExamLauncher\obj\Debug\net10.0-windows\ref\TadolaExamLauncher.dll
-D:\Project MExambro\TadolaExamSystem\TadolaExamLauncher\obj\Debug\net10.0-windows\TadolaExamLauncher.sourcelink.json
